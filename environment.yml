@@ -1,0 +1,37 @@
+name: ribo_inhib_larry
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.8  # version the notebooks were run with
+  - pip
+  # Scientific Python
+  - numpy>=1.23
+  - pandas>=1.5
+  - scipy>=1.9
+  - matplotlib>=3.6
+  - seaborn=0.13.2  # split-violin plotting in the figure notebooks
+  - scikit-learn=1.3.2  # version the TSA/TST classifier pickle was saved with
+  # Single-cell analysis
+  - leidenalg>=0.9
+  - python-igraph>=0.10
+  - umap-learn>=0.5
+  - pynndescent>=0.5
+  - pip:
+    - scanpy>=1.9
+    - anndata>=0.9
+    # Figure notebooks
+    - upsetplot==0.9.0
+    - adjustText==1.3.0
+    - statannotations==0.7.2
+    - pydeseq2==0.4.4
+    - requests
+    - jupyterlab
+    - ipykernel
+    # LARRY barcode extraction
+    - cbutools @ git+https://github.com/Iwo-K/cbutools.git@0e85727fe6cc249b8560ef8bcef5067d60ebdc0d
+    - papermill==2.6.0  # imported by cbutools
+    - cutadapt==4.9
+    # Clonal trajectory analysis
+    - chronoclone @ git+https://github.com/hiromitsuhari/ChronoClone.git@v0.1.0
