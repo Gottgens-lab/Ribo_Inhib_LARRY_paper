@@ -44,7 +44,7 @@ Fig. 1A, 2B and 3A are schematics. Supp. Fig. 1A–E come from the spectral flow
 ## Setup
 
 ```bash
-git clone https://github.com/hiromitsuhari/Ribo_Inhib_LARRY_paper.git
+git clone https://github.com/Gottgens-lab/Ribo_Inhib_LARRY_paper.git
 cd Ribo_Inhib_LARRY_paper
 
 micromamba env create -f environment.yml   # or conda
