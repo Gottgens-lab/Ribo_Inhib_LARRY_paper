@@ -7,7 +7,7 @@ Barcoded mouse HSPCs expanded in PVA split cultures were tracked by scRNA-seq on
 Clonal trajectories are analysed with ChronoClone, which is maintained as a separate package:
 
 - **ChronoClone package:** https://github.com/hiromitsuhari/ChronoClone (version 0.1.0 is used here)
-- **ChronoClone method paper:** Harimoto H, Zheng W, Gottgens B, Barile M, Wilson NK. ChronoClone links temporal clonal behavior to lineage output and mutation responses. *bioRxiv* (2026). https://doi.org/10.64898/2026.11.24.768931
+- **ChronoClone method paper:** Harimoto H, Zheng W, Gottgens B, Barile M, Wilson NK. ChronoClone links temporal clonal behavior to lineage output and perturbation responses. *bioRxiv* (2026). https://doi.org/10.64898/2026.11.24.768931
 
 ## Analyses
 
